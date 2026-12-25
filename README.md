@@ -34,7 +34,7 @@ You are free to use our data from this repository for your non-commercial **offl
 
 # License for API or commercial use (CC BY 4.0)
 
-For **commercial use** of either this dataset or our bitcoin-related APIs, please **clearly attribute** bullmarket.hu as source.
+For **commercial use** of either this dataset or our bitcoin-related APIs, please **clearly attribute** [bullmarket.hu](https://bullmarket.hu/) as source.
 
 # Liability
 
