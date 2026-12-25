@@ -1,3 +1,5 @@
+# Bitcoin Historical Prices Dataset
+
 This repository contains historical daily prices of bitcoin in currency pairs BTCUSD and BTCEUR, including open, close, low, and high price (sufficient for drawing daily candles). The data is made available by bullmarket.hu and provided in various formats.
 
 In this repository, you can find datapoints in CSV and JSON, and we also provide a public API under the conditions described in the next section.
