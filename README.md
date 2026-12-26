@@ -40,4 +40,6 @@ For **commercial use** of either this dataset or our bitcoin-related APIs, pleas
 
 The data is provided as it is. The publisher, bullmarket.hu is not responsible for any damage coming from potential data errors, inconsistencies or data unavailability regarding these datasets.
 
+Also available at: https://www.kaggle.com/datasets/bullmarkethu/bitcoin-historical-prices/data
+
 
